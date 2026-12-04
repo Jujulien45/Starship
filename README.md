@@ -10,10 +10,18 @@ To set up VSC for C embedded programming you can use this [C/C++ raspberry pico 
 ## electronics schemes
 
 ## Team
+- [Hlib](https://github.com/Iwakur): Web development, team leader.
 - [Julien](https://github.com/Jujulien45): embedded programming, social media videos.
 - Alexandra: 
 - Charlotte: Parachute creation.
 - [Loric](https://github.com/Loric-Clabots): 3D modeling, CAD, electronic schemes.
 - Éthan: Social media video editing.
 - Théo: Social media posts.
-- [Hlib](https://github.com/Iwakur): Web development.
+
+## Links
+All social media links are always up to date [here](https://lnk.bio/Starship_cansat)
+- Youtube - We don't have one yet
+- [Facebook](https://www.facebook.com/share/1HBaZpBqqZ/)
+- [Instagram](https://www.instagram.com/starship_cansat)
+- [TikTok](https://www.tiktok.com/@starship_cansat)
+- [Hlib](https://github.com/Iwakur), [Julien](https://github.com/Jujulien45), [Loric](https://github.com/Loric-Clabots)
