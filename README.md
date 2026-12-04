@@ -9,10 +9,10 @@ To set up VSC for C embedded programming you can use this [C/C++ raspberry pico 
 ## electronics schemes
 
 ## Team
-[Julien](https://github.com/Jujulien45): embedded programming, social media videos
-Alexandra: 
-Charlotte: Parachute creation.
-Loric: 3D modeling, CAD, electronic schemes.
-Éthan: Social media video editing.
-Théo: Social media posts.
-Hlib: Web development.
+- [Julien](https://github.com/Jujulien45): embedded programming, social media videos
+- Alexandra: 
+- Charlotte: Parachute creation.
+- Loric: 3D modeling, CAD, electronic schemes.
+- Éthan: Social media video editing.
+- Théo: Social media posts.
+- Hlib: Web development.
